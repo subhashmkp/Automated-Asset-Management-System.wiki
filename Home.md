@@ -9,8 +9,11 @@ This ServiceNow project uses magic (Apps Studio & Flow Designer) to track your s
 * Integrate Now Assist to allow users to report issues, request new assets, and track updates.
 
 ## Core Tables:
+
 **Assets:** Contains basic information like asset ID, type, manufacturer, model, purchase date, warranty details, location, custodian, etc.
+
 **Transactions:** Tracks movement of assets, including checkouts, check-ins, transfers, and disposals.
+
 **Maintenance:** Logs maintenance activities like scheduled services, repairs, replacement parts, and costs.
 
 ### Transaction Table Fields for Asset Management System:
